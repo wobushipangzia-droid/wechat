@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>添加我的微信</title>
+
+    <style>
+        body{
+            margin:0;
+            background:#f5f5f5;
+            font-family:Arial;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+        
+        .box{
+            width:90%;
+            max-width:420px;
+            background:#fff;
+            border-radius:20px;
+            padding:25px;
+            text-align:center;
+            box-shadow:0 10px 30px rgba(0,0,0,.1);
+        }
+        
+        img{
+            width:100%;
+            border-radius:15px;
+        }
+        
+        .btn{
+            display:block;
+            margin-top:20px;
+            background:#07C160;
+            color:#fff;
+            padding:15px;
+            border-radius:999px;
+            text-decoration:none;
+            font-size:18px;
+        }
+    </style>
+
+    <style>
+        p{
+        	color:red;
+          	font-size:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h2>添加我的微信</h2>
+
+        <p>长按识别二维码添加好友</p>
+
+        < img src="wx.jpg">
+
+            <a class="btn" href="weixin://">
+                打开微信
+            </a>
+
+    </div>
+
+    <script>
+        setTimeout(function(){
+            location.href = "weixin://";
+        },1000);
+    </script>
+
+
+    <script>
+        $(function(){
+          $("p").hover(function(){
+            $(this).css("background","#000");
+          });
+        });
+    </script>
+</body>
+
+</html>
